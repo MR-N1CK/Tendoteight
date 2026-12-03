@@ -1,0 +1,25 @@
+# Exclude source code, runtime configs, and agent metadata
+*.py
+*.json
+*.log
+*.ovpn
+*.key
+*.crt
+*.pem
+__pycache__/
+venv/
+.venv/
+backup/
+.env
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+
+# Keep documentation & sanitized PoC only
+!README.md
+!LICENSE
+!.gitignore
+!docs/
+!docs/**
+!poc/
+!poc/sample_client.ovpn
