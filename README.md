@@ -1,3 +1,7 @@
+<p align="center"><img src="docs/cover.svg" alt="TenDotEight private OpenVPN lab deployment cover" width="100%"></p>
+
+**Visual guide:** The cover is an editorial project graphic. The topology below explains the lab network. New real deployment footage will be added when a fresh capture is available.
+
 # 🛡️ VPNX (TenDotEight) — Automated OpenVPN Lab Network Deployer
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
@@ -53,11 +57,7 @@ flowchart TD
 
 ## 🎥 Deployment Demonstration & Artifacts
 
-![VPNX Deployment Demonstration](docs/demo.gif)
-
-- **Sanitized Client Profile Example:** [`poc/sample_client.ovpn`](poc/sample_client.ovpn)
-- **Terminal Diagnostics Capture:** [`docs/preview.png`](docs/preview.png)
-- **Full Demo Recording:** [`docs/demo.mp4`](docs/demo.mp4)
+The [sanitized client profile example](poc/sample_client.ovpn) shows the output format. A new demo will document pre-flight checks, provisioning, profile issuance, and isolated connectivity.
 
 ---
 
